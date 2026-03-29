@@ -1,0 +1,11 @@
+# Reflection on Power, Imagination, and Community-Centered Leadership
+
+Dear Tais,
+
+This week's materials helped me realize that systems and institutions, including public health organizations, often limit imagination and innovation to what is measurable, fundable, and evidence-based. In doing so, they can unintentionally restrict community-defined visions of health. Because of this, my understanding of power has shifted. I now see it as something that lives within organizational structures, quietly shaping which futures can be imagined and which can actually be pursued.
+
+Two competencies from Corbie et al. that stand out to me are meaningful community engagement and collaboration and partnerships. Meaningful community engagement matters because it creates space for communities to define their own priorities and visions for the future, rather than bending those visions to fit institutional agendas driven by donors or organizations. Collaboration and partnerships build on this by bringing together different forms of knowledge and lived experience, including culture, to shape real solutions. Together, these two competencies go beyond simple inclusion. They actively work to redistribute and decentralize imaginative power.
+
+At the same time, the structure of the Nonprofit Industrial Complex often makes it difficult to fully live out these competencies. Project timelines, funding requirements, and donor priorities can shrink the space available for deep engagement. Trainings and honest conversations can help by opening up dialogue about power, encouraging practices that truly center community voices, and supporting leaders in expanding what equitable leadership can look like in practice. When community voices are genuinely centered, it also pushes back against rigid frameworks, making more room for creativity, reflection, and trying new approaches.
+
+While both *Into the Fire* and *Building Resilient Organizations* focus on transformation, I connect more with *Into the Fire*'s call to embrace imagination. Its emphasis on creativity, rest, and long-term visioning feels more meaningful to me personally, and it ties directly to the work I do through art, culture, and activism. Rather than simply trying to fix broken systems, it invites us to reimagine them from the ground up and build something rooted in grassroots values.
